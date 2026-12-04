@@ -1,26 +1,26 @@
 {
   "owner": "Zhanli Li",
   "scholar_user": "LW5bAdAAAAAJ",
-  "citations": 44,
+  "citations": 53,
   "papers": 4,
   "per_paper": [
     {
       "title": "ESG rating disagreement and corporate Total Factor Productivity: Inference and prediction",
-      "citations": 29
+      "citations": 37
     },
     {
       "title": "DeepRead: Document Structure-Aware Reasoning to Enhance Agentic Search",
-      "citations": 12
+      "citations": 14
     },
     {
       "title": "Navigating Large-Scale Document Collections: MuDABench for Multi-Document Analytical QA",
-      "citations": 3
+      "citations": 2
     },
     {
       "title": "Data World: Scaling Data Environments from Scratch",
       "citations": 0
     }
   ],
-  "source": "anysearch",
-  "updated": "2026-12-03T07:45:35Z"
+  "source": "openalex",
+  "updated": "2026-12-04T15:00:07Z"
 }
