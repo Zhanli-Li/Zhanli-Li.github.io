@@ -11,7 +11,7 @@ redirect_from:
 
 🎓 Previously, from 2024 to February 2025, I was mentored by [Prof. Zichao Yang (杨子超)](https://www.yzc.me) at ZUEL, working on causal inference. From February 2025 to March 2026, I was an intern at [ICT](http://www.ict.cas.cn/) and <a class="company-badge" href="https://www.paodingai.com/"><img class="company-badge__logo" src="{{ '/images/logos/pai-tech.png' | relative_url }}" alt="PAI TECH logo">PAI TECH (庖丁科技)</a>, supervised by [Prof. Yixuan Cao (曹逸轩)](https://yixuancao.github.io/), working on document intelligence with [Prof. Ping Luo (罗平)](https://ping-luo.github.io/)'s team.
 
-💬 Beyond academic research, I enjoy playing table tennis, running, and cycling in my free time. I am also a big fan of video games, especially Valorant—where I mainly play as a Duelist, frequently locking in Phoenix, Neon, and Omen—as well as MOBA mobile games. I welcome anyone interested in my work or seeking potential collaborations to reach out via email: lizhanli@stu.zuel.edu.cn.
+💬 Beyond academic research, I enjoy playing table tennis, running, and cycling in my free time. I am also a big fan of video games, especially Valorant—where I mainly play as a Duelist, frequently locking in Phoenix, Neon, Omen, and Hush—as well as MOBA mobile games. I welcome anyone interested in my work or seeking potential collaborations to reach out via email: lizhanli@stu.zuel.edu.cn.
 
 ## Selected Publications 📓
 
