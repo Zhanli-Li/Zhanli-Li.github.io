@@ -1,12 +1,12 @@
 {
   "owner": "Zhanli Li",
   "scholar_user": "LW5bAdAAAAAJ",
-  "citations": 3,
+  "citations": 34,
   "papers": 4,
   "per_paper": [
     {
       "title": "ESG rating disagreement and corporate Total Factor Productivity: Inference and prediction",
-      "citations": 0
+      "citations": 31
     },
     {
       "title": "DeepRead: Document Structure-Aware Reasoning to Enhance Agentic Search",
@@ -22,5 +22,5 @@
     }
   ],
   "source": "anysearch",
-  "updated": "2026-12-16T02:28:10Z"
+  "updated": "2026-12-16T17:23:35Z"
 }
